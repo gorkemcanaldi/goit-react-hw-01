@@ -5,7 +5,7 @@
   border-radius: 5px;
   text-align: center;
   background-color: #fefefe;
-  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
   font-family: Arial, sans-serif;
 }
 
@@ -24,7 +24,8 @@
   margin-top: 10px;
 }
 
-.tag, .location {
+.tag,
+.location {
   color: #777;
   margin-top: 5px;
   font-size: 14px;
@@ -43,12 +44,11 @@
   flex: 1;
   padding: 10px 0;
   border-right: 1px solid #ddd;
-  background-color: #e0e0e0
+  background-color: #e0e0e0;
 }
 
 .stats li:last-child {
   border-right: none;
-  
 }
 
 .label {

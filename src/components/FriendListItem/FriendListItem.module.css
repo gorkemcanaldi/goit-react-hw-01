@@ -1,16 +1,15 @@
-
 .item {
   border: 1px solid black;
   border-radius: 8px;
-  width: 120px;  /* İstersen genişliği ayarla */
+  width: 120px; /* İstersen genişliği ayarla */
   padding: 10px;
   text-align: center;
-  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
   background-color: white;
 }
 
 .avatar {
-  width: 60px;  /* Resim boyutu */
+  width: 60px; /* Resim boyutu */
   height: 60px;
   object-fit: cover;
   margin-bottom: 8px;
